@@ -18,19 +18,7 @@ PRODUCT_NAME := lineage_picasso
 PRODUCT_DEVICE := picasso
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Redmi
-PRODUCT_MODEL := Redmi K30 5G
-
-# Lunch banner maintainer variable
-RISING_MAINTAINER="Akitlove"
-
-# Chipset/Maintainer properties (ro.rising.chipset/ro.rising.maintainer)
-# Set RISING_MAINTAINER for version control
-# (Optional if builder is setting properties via init_<device>.cpp)
-PRODUCT_BUILD_PROP_OVERRIDES += \
-    RisingChipset="Redmi K30 5G" \
-    RisingMaintainer="Akitlove"
-
-RISING_MAINTAINER := Akitlove
+PRODUCT_MODEL := Redmi K30i 5G
 
 # Disable/enable blur support, false by default
 TARGET_ENABLE_BLUR := true
@@ -42,8 +30,8 @@ PRODUCT_NO_CAMERA := false
 TARGET_PREBUILT_LAWNCHAIR_LAUNCHER := true
 
 # CORE build flags
-WITH_GMS := true
-TARGET_USES_PICO_GAPPS := true
+# WITH_GMS := true  # disabled: no GMS vendor in pure LineageOS; keep reserved space for GApps
+# TARGET_USES_PICO_GAPPS := true
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 

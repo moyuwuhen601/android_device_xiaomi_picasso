@@ -32,6 +32,10 @@ DEVICE_PACKAGE_OVERLAYS += \
 # Shipping API level
 PRODUCT_SHIPPING_API_LEVEL := 29
 
+# The 4.19 lito kernel does not enable CONFIG_CFI_CLANG, which Android 17's kernel FCM level 7
+# requires. Skip OTA kernel version/config enforcement instead of claiming conformance.
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
+
 # Inherit from sm7250-common
 $(call inherit-product, device/xiaomi/sm7250-common/lito.mk)
 

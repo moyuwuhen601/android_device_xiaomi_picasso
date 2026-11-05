@@ -12,7 +12,7 @@ DEVICE_PATH := device/xiaomi/picasso
 BUILD_BROKEN_DUP_RULES := true
 
 # Assert
-TARGET_OTA_ASSERT_DEVICE := picasso,milito
+TARGET_OTA_ASSERT_DEVICE := picasso,picasso_48m,milito
 
 # Display
 TARGET_SCREEN_DENSITY := 440
